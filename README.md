@@ -18,7 +18,7 @@ I'm passionate about building secure, reliable automotive systems and making com
 
 | Domain | Technologies |
 | :--- | :--- |
-| Embedded | C, C++, ARM Cortex-M, STM32, AUTOSAR |
+| Embedded | C, C++, ARM, FBL, AUTOSAR |
 | Desktop | C#, .NET, WinForms, WPF, WebView2 |
 | Frontend | Vue, TypeScript, HTML, CSS |
 | Automotive | CAN, CAN FD, ISO-TP, UDS |
