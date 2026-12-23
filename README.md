@@ -14,6 +14,14 @@ I'm passionate about building secure, reliable automotive systems and making com
 - 🛠️ Desktop engineering tools, SDKs and code generation
 - 🤖 AI-assisted development, testing and automation
 
+## Automotive Cybersecurity & Compliance
+
+- **Cybersecurity Engineering:** ISO/SAE 21434
+- **Regulatory Compliance:** UN R155 · UN R156
+- **Chinese Automotive Standards:** GB 44495 · GB 44496
+- **Data Protection & Privacy:** GDPR
+- **Vehicle Type Approval:** VTA
+
 ## Tech Stack
 
 | Domain | Technologies |
