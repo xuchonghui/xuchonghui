@@ -2,45 +2,54 @@
 
 **Automotive Cybersecurity Engineer @ Vikeer**
 
-I work at Vikeer (宁波威奇尔电子有限公司), focusing on connected vehicle cybersecurity, ECU security, embedded software, and security engineering tools.
+I'm an automotive cybersecurity engineer at Vikeer (宁波威奇尔电子有限公司), working at the intersection of connected vehicle security, embedded software, regulatory compliance, and engineering tool development.
 
-I'm passionate about building secure, reliable automotive systems and making complex engineering workflows simpler.
+## 🎯 Professional Focus
 
-## What I Do
+- **Automotive Cybersecurity** — TARA, cybersecurity requirements, security architecture, and cybersecurity validation
+- **Embedded Systems** — MCU development, secure boot, secure communication, cryptography, and secure storage
+- **Vehicle Diagnostics** — CAN, CAN FD, ISO-TP, UDS, and ECU programming
+- **Engineering Tools** — SDK architecture, configuration-driven code generation, diagnostic software, and test automation
+- **AI-assisted Engineering** — AI-powered development workflows and intelligent engineering tools
 
-- 🚗 Automotive electronics, ECU software and diagnostics
-- 🔐 Automotive cybersecurity and secure embedded software
-- ⚙️ MCU development, CAN, CAN FD, ISO-TP and UDS
-- 🛠️ Desktop engineering tools, SDKs and code generation
-- 🤖 AI-assisted development, testing and automation
+## 🛡️ Cybersecurity Standards & Regulations
 
-## Automotive Cybersecurity & Compliance
+| Category | Standards & Regulations |
+| :--- | :--- |
+| Cybersecurity Engineering | ISO/SAE 21434 |
+| Automotive Cybersecurity | UN R155 · GB 44495 |
+| Software Updates | UN R156 · GB 44496 |
+| Data Protection & Privacy | GDPR |
+| Vehicle Homologation | VTA (Vehicle Type Approval) |
 
-- **Cybersecurity Engineering:** ISO/SAE 21434
-- **Regulatory Compliance:** UN R155 · UN R156
-- **Chinese Automotive Standards:** GB 44495 · GB 44496
-- **Data Protection & Privacy:** GDPR
-- **Vehicle Type Approval:** VTA
-
-## Tech Stack
+## 💻 Tech Stack
 
 | Domain | Technologies |
 | :--- | :--- |
-| Embedded | C, C++, ARM, FBL, AUTOSAR |
-| Desktop | C#, .NET, WinForms, WPF, WebView2 |
-| Frontend | Vue, TypeScript, HTML, CSS |
-| Automotive | CAN, CAN FD, ISO-TP, UDS |
-| Engineering | Python, CMake, Git, MISRA C |
+| Programming | C · C++ · C# · Python · TypeScript |
+| Embedded | ARM · RH850 · FBL · AUTOSAR |
+| Desktop | .NET · WinForms · WPF · WebView2 |
+| Frontend | Vue.js · HTML · CSS |
+| Automotive | CAN · CAN FD · ISO-TP · UDS |
+| Software Engineering | Git · CMake · MISRA C · Automated Testing |
 
-## What I'm Building
+## 🚀 What I'm Building
 
-- Reusable cybersecurity components for embedded systems
-- ECU diagnostic and engineering toolchains
-- Configuration-driven SDKs and code generators
-- Tools that simplify software integration, testing and validation
+- **Embedded Cybersecurity SDKs** — Reusable and portable security components for automotive ECUs.
+- **Automotive Diagnostic Tools** — ECU diagnostics, programming, and automated testing platforms.
+- **Engineering Toolchains** — Configuration-driven code generation, software integration, and validation tools.
+- **Security Automation** — Tools that simplify cybersecurity engineering, security testing, and compliance workflows.
 
-## Beyond Work
+## 🌱 Beyond Work
 
-I enjoy programming, DIY electronics and building useful things.
+I enjoy programming, DIY electronics, exploring new technologies, and playing table tennis.
 
-> Build reliable software. Make complex systems simpler.
+---
+
+<div align="center">
+
+**Secure by Design · Reliable by Engineering**
+
+*Making complex systems simpler, safer, and more reliable.*
+
+</div>
